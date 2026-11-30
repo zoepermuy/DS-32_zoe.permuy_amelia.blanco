@@ -12,7 +12,7 @@ public class MovimientoDano extends Movimiento {
     public void ejecutar(Criatura user, Criatura objetivo) {
         int dano = (user.getAtaque() * potencia) / (2 * objetivo.getDefensa());
 
-        dano = Math.max(1, dano); //evitar que sea menor que 1
+        dano = Math.max(1, dano); //para evitar que sea menor que 1
 
         objetivo.recibirDano(dano);
     }

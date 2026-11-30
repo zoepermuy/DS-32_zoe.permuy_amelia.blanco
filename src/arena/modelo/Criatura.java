@@ -18,7 +18,7 @@ public class Criatura {
 
         this.nombre = nombre;
         this.pvMaximos = pvMaximos;
-        this.pvActuales = pvMaximos; //Todas las criaturas comienzan con la vida al máximo
+        this.pvActuales = pvMaximos; //Todas las criaturas comienzan con la vida al maximo
         this.ataque = ataque;
         this.defensa = defensa;
         this.movimiento1 = movimiento1;

@@ -1,4 +1,3 @@
-
 package arena.modelo;
 
 import arena.alteraciones.Alteracion;

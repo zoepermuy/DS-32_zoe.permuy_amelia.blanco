@@ -1,4 +1,3 @@
-
 package arena.modelo;
 
 public class MovimientoCuracion extends Movimiento {

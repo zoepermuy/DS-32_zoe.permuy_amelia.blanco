@@ -1,5 +1,4 @@
 package arena.alteraciones;
-
 import arena.modelo.Criatura;
 
 public class Confusa extends AlteracionTemporal {

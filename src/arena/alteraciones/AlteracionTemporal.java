@@ -18,4 +18,5 @@ public abstract class AlteracionTemporal implements Alteracion {
     public boolean haTerminado() {
         return turnosRestantes == 0;
     }
+
 }

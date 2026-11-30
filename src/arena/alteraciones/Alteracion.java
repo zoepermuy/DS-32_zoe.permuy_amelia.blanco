@@ -1,5 +1,4 @@
 package arena.alteraciones;
-
 import arena.modelo.Criatura;
 
 public interface Alteracion {

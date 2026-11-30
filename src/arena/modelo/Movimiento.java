@@ -11,5 +11,5 @@ public abstract class Movimiento {
         return nombre;
     }
 
-    public abstract void ejecutar(Criatura user, Criatura objectivo); //abstracto ya que cada tipo de movimiento lo utiliza a su manera
+    public abstract void ejecutar(Criatura user, Criatura objectivo); //abstracto ya que cada tipo de movimiento lo utiliza de una forma diferente
 }
