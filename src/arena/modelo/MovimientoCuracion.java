@@ -1,12 +1,13 @@
 package arena.modelo;
 
 public class MovimientoCuracion extends Movimiento {
-
-    private int cantidadCuracion; //cuantos PV recupera
+    private final int cantidadCuracion;
     private int usosRestantes;
 
     public MovimientoCuracion(String nombre, int cantidadCuracion) {
         super(nombre);
+        if (cantidadCuracion <= 0)
+            throw new IllegalArgumentException("La curación debe ser positiva");
         this.cantidadCuracion = cantidadCuracion;
         this.usosRestantes = 2;
     }
@@ -19,12 +20,7 @@ public class MovimientoCuracion extends Movimiento {
         }
     }
 
-    public int getUsosRestantes() {
-        return usosRestantes;
-    }
-
-    public boolean puedeUsarse() {
-        return usosRestantes > 0;
-    }
+    public boolean puedeUsarse() { return usosRestantes > 0; }
+    public void reiniciarUsos() { usosRestantes = 2; }
 }
 

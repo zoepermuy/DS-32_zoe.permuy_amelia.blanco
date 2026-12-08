@@ -2,7 +2,6 @@ package arena.alteraciones;
 import arena.modelo.Criatura;
 
 public class Confusa extends AlteracionTemporal {
-
     @Override
     public boolean puedeActuar() {
         return true;

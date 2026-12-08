@@ -1,19 +1,20 @@
 package arena.modelo;
 
 public class MovimientoDano extends Movimiento {
-    private int potencia;
+    private final int potencia;
 
     public MovimientoDano(String nombre, int potencia) {
-        super(nombre); //llamamos al constructor de la clase padre
+        super(nombre);
+        if (potencia <= 0)
+            throw new IllegalArgumentException("La potencia debe ser positiva");
         this.potencia = potencia;
     }
 
     @Override
     public void ejecutar(Criatura user, Criatura objetivo) {
-        int dano = (user.getAtaque() * potencia) / (2 * objetivo.getDefensa());
-
-        dano = Math.max(1, dano); //para evitar que sea menor que 1
-
-        objetivo.recibirDano(dano);
+        int dano = (int) (((long) user.getAtaque() * potencia) / (2L * objetivo.getDefensa()));
+        objetivo.recibirDano(Math.max(1, dano));
     }
+
+    public int getPotencia() { return potencia; }
 }

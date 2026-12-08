@@ -1,7 +1,7 @@
 package arena.alteraciones;
 import arena.modelo.Criatura;
 
-public class Dormida extends AlteracionTemporal{ //PONER INFORME QUE NO TENEMOS QUE USAR NI AVANZAR TURNO NI HA TERMINADO YA QUE ES HEREDADA DE ALTERACIONTEMPORAL
+public class Dormida extends AlteracionTemporal{
     @Override
     public boolean puedeActuar() {
         return false;
