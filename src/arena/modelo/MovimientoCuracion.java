@@ -22,5 +22,8 @@ public class MovimientoCuracion extends Movimiento {
 
     public boolean puedeUsarse() { return usosRestantes > 0; }
     public void reiniciarUsos() { usosRestantes = 2; }
+    public int getUsosRestantes() {
+        return usosRestantes;
+    }
 }
 

@@ -14,9 +14,15 @@ public class Entrenador {
     public Entrenador(String nombre, List<Criatura> equipo) {
         if (nombre == null || nombre.trim().isEmpty())
             throw new IllegalArgumentException("El nombre del entrenador no puede estar vacío");
-        if (equipo == null || equipo.isEmpty() || equipo.size() > 3)
-            throw new IllegalArgumentException("El equipo debe tener entre 1 y 3 criaturas");
-        if (equipo.contains(null)) throw new IllegalArgumentException("El equipo no puede contener criaturas null");
+        if (equipo == null || equipo.isEmpty() || equipo.size() > 3) {
+            throw new IllegalArgumentException();
+        }
+
+        for (Criatura criatura : equipo) {
+            if (criatura == null) {
+                throw new IllegalArgumentException();
+            }
+        }
 
         this.nombre = nombre;
         this.equipo = new ArrayList<>(equipo);
